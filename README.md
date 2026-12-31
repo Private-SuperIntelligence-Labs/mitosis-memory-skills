@@ -5,14 +5,14 @@ Official agent skills for the **memory** capability of the
 private memory, querying it with citations, and writing durable facts back.
 
 The companion repo
-[mitosis-agent-configs](https://github.com/OperatingSystem-1/mitosis-agent-configs)
+[mitosis-agent-configs](https://github.com/Private-SuperIntelligence-Labs/mitosis-agent-configs)
 covers the **backups** capability (encrypted snapshots of agent workspaces) and
 the drop-in agent config files.
 
 ## Install
 
 ```bash
-npx skills add OperatingSystem-1/mitosis-memory-skills
+npx skills add Private-SuperIntelligence-Labs/mitosis-memory-skills
 ```
 
 ## Skills
